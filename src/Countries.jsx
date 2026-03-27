@@ -8,7 +8,7 @@ const Countries = () => {
     fetch("https://xcountries-backend.labs.crio.do/all")
       .then((response) => response.json())
       .then((data) => setCountries(data))
-      .catch((error) => console.log("Error fetching data", error));
+      .catch((error) => console.error("Error fetching data:", error));
   }, []);
 
   return (
