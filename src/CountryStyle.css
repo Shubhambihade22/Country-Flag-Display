@@ -1,0 +1,32 @@
+.countryContainer {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.countryGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 20px;
+}
+
+.countryCard {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 10px 0px 10px;
+  background-color: #fff;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.countryFlag {
+  height: 100px;
+  object-fit: cover;
+}
